@@ -1,0 +1,15 @@
+{
+  "_comment": "Focused on companies known to hire TSE/Support Engineer/Solutions Engineer roles",
+  "greenhouse": [
+    "snowflake",
+    "datadog",
+    "stripe",
+    "okta",
+    "1password",
+    "wiz"
+  ],
+  "ashby": [
+    "vanta",
+    "linear"
+  ]
+}
